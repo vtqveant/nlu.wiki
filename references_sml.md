@@ -1,10 +1,3 @@
----
-format: markdown
-toc: yes
-categories: content
-title: Machine Learning
-...
-
 ## PAC Learning
 
 Cohen, W. W. 1995a. “Pac-learning recursive logic programs: Negative results.” *arXiv preprint cs/9505105* 2: 541–573.

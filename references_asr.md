@@ -1,11 +1,3 @@
----
-format: markdown
-toc: yes
-categories: content
-title: Automatic Speech Recognition
-...
-
-
 ## Feature Geometry
 
 Clements, G. N. 1999. “The geometry of phonological features.” *Phonological theory: the essential readings*: 201.

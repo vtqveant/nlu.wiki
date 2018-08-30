@@ -1,9 +1,3 @@
----
-format: markdown
-toc: no
-title: References
-...
-
 *Это экспорт в markdown разных ссылок; больше с уклоном в распознавание речи; не обновлялось с весны 2013; если нужен bibtex, спрашивайте. - К.*
 
 [Machine Learning](references_sml)  
