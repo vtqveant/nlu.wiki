@@ -1,27 +1,6 @@
----
-format: markdown
-categories: administrivia
-toc: yes
-title: Программа чтений
-...
+## Примерный список работ и тем (2013 г.)
 
-
-# Общая концепция
-
-Семинар посвящен пониманию естественного языка. Основная задача, которую преследует цикл в целом -- подойти к обсуждению вопроса о возможных путях интеграции двух различных подходов к задачам лингвистической семантики и обработки естественного языка: подхода на основе символических (логических) формализмов и в известной степени противоречащему ему в современной практике подхода на основе статистического машинного обучения. Предполагается, что современные достижения в целом ряде смежных областей могут позволить выработать интегральный подход, потребность в котором остро ощущается в большом числе практических приложений. 
-
-Рассматриваемые темы включают введение в лингвистическую семантику, подходы к ее формализации, обсуждение выразительной силы классической логики первого порядка и различных вариантов неклассической логики, теорию моделей, логическое программирование и ряд приложений к задачам понимания естественного языка. Другая линия относится к   рассмотрению современных разработок и подходов в области машинного обучения, в особенности ориентированных на обнаружение признаков или нахождение наилучшего представления данных, а также включает работы, посвященные задаче совместного использования символических и статистических методов в рамках интегрированных систем. Отдельный блок посвящен математическим методам и теориям, используемым в рассматриваемых задачах. Хотя задачи глубокого изучения различных математических и логических теорий не ставится, ожидается, что участники семинара смогут освоиться с нотацией и своеобразным "математическим метаязыком", часто затрудняющими понимание даже вполне естественных и интуитивных логических соображений.
-
-Целевая аудитория -- участники R&D-группы и все интересующиеся. Мероприятие предполагается в формате "reading group", частота проведения -- раз в две недели. Перед встречей участникам будет предложена статья или фрагмент книги для ознакомления. Предполагаемый регламент на самом мероприятии: а) краткое введение в проблематику, обоснование выбора статьи (ведущий, 20 минут), б) доклад одним из участников по тексту статьи (40 минут), в) обсуждение (30 минут). Ориентировочное время на подготовку участников к встрече (самостоятельное прочтение статьи) - около двух часов. Тексты для чтения преимущественно на английском языке, некоторая часть на русском. Предпочтение отдается основополагающим работам и кратким обзорам. Возможно проведение демонстраций программных систем (от участников может потребоваться наличие ноутбука для выполнения заданий). Требования к начальной подготовке: интерес к проблематике, способность читать.
-
-
-# Примерный список работ и тем
-
-## Формальная семантика
-
-*Задачи блока: предоставить краткое введение в формальную семантику без претензии на полноту и глубину; закрыть пробелы, ввести основную терминологию, понять проблематику, познакомиться с историческим контекстом, узнать несколько имен.*
-
-### "Фон"
+### Формальная семантика &ndash; идеи
 
 1. Основные идеи. 
     - [Фреге, "Смысл и денотат", 1892](http://lpcs.math.msu.su/~uspensky/journals/siio/35/35_15FREGE.pdf) (денотат и референт)
@@ -58,7 +37,7 @@ title: Программа чтений
     - Catastrophe-theoretical semantics (Ren\'{e} Thom) [Wolfgang Wildgen, 1982. Catastrophe Theoretic Semantics. An elaboration and application of Ren\'{e} Thom's theory.](http://www.google.com/books?hl=ru&lr=&id=RFw-0Le2ZYwC&oi=fnd&pg=PP2&dq=Catastrophe+Theoretic+Semantics&ots=UYHsr7VECc&sig=vGeFVb8PprZcduFMnI9wIg5d5eE)
 
 
-### "Фигуры"
+### Формальная семантика &ndash; теории
 1. Грамматика Монтегю. 
     - [Montague, Richard, 1973. "The Proper Treatment of Quantification in Ordinary English"](https://www.blackwellpublishing.com/content/BPL_Images/Content_store/Sample_chapter/9780631215417/Portner.pdf)
     - [Парти Б. Х. Лекции по формальной семантике](http://people.umass.edu/partee/)
@@ -74,10 +53,6 @@ title: Программа чтений
     - *Публикации М. Р. Пентуса по исчислению Ламбека*
     - [Steedman, Baldridge. Combinatory Categorial Grammar.](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=72855D209B0E60BBD9D0AE1901FDCA16?doi=10.1.1.225.189&rep=rep1&type=pdf)
 
-
-## Логика и логическое программирование
-
-*Задачи блока: узнать об основных подходах к моделированию семантики естественных языков; сформировать четкое представление о сущности семантики через обращение к теории моделей. Последовательно рассмотреть ряд конструкций, предлагавшихся для моделирования семантики (от простых табличных методов для классической логики высказываний к сложным теоретико-категорным конструкциям для неклассических логик); рассмотреть ряд практических методов и реализаций из области логического программирования, в т.ч. в приложении к обработке естественного языка.*
 
 ### Теория моделей в приложении к лингвистической семантике
 1. Логики для описания фрагментов естественного языка: какие подходят и какие именно естественно-языковые явления способны выразить. 
@@ -107,22 +82,7 @@ title: Программа чтений
     - [Abramsky, Sadrzadeh, 2014. Semantic Unification](http://arxiv.org/abs/1403.3351)
 
 
-### Приложения
-1. Reasoners и автоматическое доказательство теорем.
-2. Solvers и поиск моделей.
-3. Дедуктивные базы данных и абдукция. 
-    - [Дейт, К. Дж. Введение в системы баз данных, 8-е издание -- М.: Издательский дом "Вильямс", 2008 -- стр. 971-1014] (глава "Логические системы управления базами данных"), 
-    - [Vrain, C, and D Laurent. "Updates, Induction and Abduction in Deductive Databases." Proc. ECAI] и вспомнить про Ч. Пирса и понятие абдукции.
-4. Circumscription и "common sense reasoning" (Дж. МакКарти)  
-    - [McCarthy, J. (April 1980). "Circumscription -- A form of non-monotonic reasoning". Artificial Intelligence 13, pp. 27–39.](ftp://reports.stanford.edu/pub/cstr/reports/cs/tr/80/788/CS-TR-80-788.pdf)
-5. Stable Model Semantics и Answer Set Programming. 
-    - [Eiter, Ianni, Krennwallner. 2009. Answer set programming: A primer.](http://www.kr.tuwien.ac.at/staff/tkren/pub/2009/rw2009-asp.pdf)
-6. Использование ASP и ATP в задаче RTE. 
-    - [Recognising Textual Entailment with Robust Logical Inference. J. Bos, K. Markert (2006), Machine Learning Challenges, MLCW 2005, LNAI (Vol 3944).](http://www.let.rug.nl/bos/pubs/BosMarkert2006MLCW.pdf)
-
-## Статистическое машинное обучение
-
-*Задачи блока: познакомиться с идеей отыскания представления данных в структурном (символическом,  алгебраическом) виде с помощью машинного обучения.*
+## Машинное обучение
 
 1. Pattern Theory. 
     - [U. Grenander. Pattern Theory: From Representation to Inference.] (Имеется русский перевод: Гренандер У. Лекции по теории образов. В 3-х томах. 1979-1985?)
@@ -136,7 +96,7 @@ title: Программа чтений
 5. Representation Learning и глубокие архитектуры.  
     - [Bengio, Yoshua. "Learning Deep Architectures for AI." Foundations and Trends in Machine Learning 2.1 (2009), pp. 1–127](http://www.iro.umontreal.ca/~bengioy/papers/ftml_book.pdf)
     - [Bengio, Yoshua, Aaron C Courville, and Pascal Vincent. "Represenation Learning: a Review and New Perspectives." CoRR abs/1206.5.1993 (2012), pp. 1–34](http://arxiv.org/abs/1206.5538)
-6. Нейросимволическая интеграция и когнитивные архитектуры. 
+6. Нейросимвольная интеграция и когнитивные архитектуры 
     - [Bader, Hitzler. 2005. Dimensions of neural-symbolic integration -- a structured survey.](http://arxiv.org/pdf/cs/0511042.pdf)
     - [Fenstad, Jens Erik (2006). Grammar, Geometry and Brain, In Torgrim Solstad; Atle Gronn \& Dag Trygve Truslew Haug (ed.),  A Festschrift for Kjell Johan Saebo: In Partial Fulfilment of the Requirements for the Celebration of his 50th Birthday.  Forfatterne.  ISBN 978-82-997289-0-4.  Kapittel.  s 59 - 73]
     - [Hummel, J. and K. Holyoak. (1997). Distributed Representations of Structure: A Theory of Analogical Access and Mapping. Psychological Review, Vol. 104, No. 3., 427-466.](http://courses.media.mit.edu/2004spring/mas966/hummel_and_holyoak%201997.pdf)
@@ -147,15 +107,3 @@ title: Программа чтений
     - [Socher et al. 2013. Semantic Compositionality through Recursive Matrix-Vector Spaces.](http://nlp.stanford.edu/pubs/SocherHuvalManningNg_EMNLP2012.pdf)
     - [Coecke et al. 2011. Mathematical Foundations for a Compositional Distributional Model of Meaning.](http://arxiv.org/abs/1003.4394)
 
-
-## Матметоды
-
-*Задачи блока: познакомиться с рядом математических методов, используемых для решения рассматривавшихся задач; осознать близость методов и взаимосвязь задач.*
-
-1. Множества со структурой. 
-    - [Н. Бурбаки, Архитектура математики.](http://www.ega-math.narod.ru/Math/Bourbaki.htm)
-2. Введение в теорию категорий, теорию топосов, теорию пучков.
-    - [Голдблатт Р. Топосы. Категорный анализ логики. М.: Мир, 1983]
-3. Homotopy Type Theory 
-    - [Awodey, Pelayo, Warren, 2013. Voevodsky's Univalence Axiom in homotopy type theory](http://arxiv.org/abs/1302.4731)
-    - [The HoTT Book](http://homotopytypetheory.org/book/)

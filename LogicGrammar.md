@@ -1,11 +1,3 @@
----
-format: markdown
-toc: no
-title: Логический подход в лингвистических формализмах
-...
-
-*В контексте подготовки к SemEval здесь в первую очередь интересны формализмы, связанные с CCG и Pregroup Grammar (их использует "оксфордская группа"). Два направления работ - Clark, Curran и др. по CCG и Moot, Baldridge и др. по мультимодальным расширениям категориальных грамматик (MMCCG) называют в числе причин недавнего возрождения интереса к категориальным грамматикам. Интересное и, возможно, релевантное направление - связь категориальных и унификационных грамматик, напр. UCG. Эта связь важна также из-за того, что многие синтаксические формализмы опираются на унификацию и/или Typed Feature Structures (TFS), в их числе такие известные подходы как LFG, HPSG, AGFL.*
-
 # Формализмы
 
 ### Категориальная грамматика
@@ -44,6 +36,9 @@ title: Логический подход в лингвистических фо�
 
  * Independence-Friendly Logic - Hintikka, Sandu
  * Продолжения (continuations)
+ * Parsing as deduction (Warren and Pereira, Kallmayer)
+ * Parsing schemata (Sikkel, Gomez-Rodriguez)
+
 
 # Tutorials, Workshops, Courses
 
@@ -65,4 +60,3 @@ title: Логический подход в лингвистических фо�
  * [Grammix](http://hpsg.fu-berlin.de/Software/Grammix/) - collection of tools for TFS, LFG, HPSG etc.
  * [LiLFeS](http://www.nactem.ac.uk/lilfes/) - LiLFeS is a programming language using Typed Feature Structures.
  * [DELPH-IN](http://www.delph-in.net/wiki/index.php/Home) - HPSG, MRS
- * TODO

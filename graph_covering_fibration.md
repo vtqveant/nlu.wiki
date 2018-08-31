@@ -2,7 +2,7 @@ Intro: Накрытия графов, вложения графов, рассл�
 
 Keywords: underspecification and ambiguity in TFS/AVM/TAG etc. --> graph representations --> graph embeddings --> Riemannian sphere coverings --> Geometry
 
-**TODO очень разобрать**
+**TODO разобрать**
 
  * Leighton, 1981. Finite Common Coverings of Graphs.
  * Chambers, Letscher. Persistent Homology Over Directed Acyclic Graphs.
