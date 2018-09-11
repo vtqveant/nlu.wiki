@@ -60,3 +60,4 @@
  * [Grammix](http://hpsg.fu-berlin.de/Software/Grammix/) - collection of tools for TFS, LFG, HPSG etc.
  * [LiLFeS](http://www.nactem.ac.uk/lilfes/) - LiLFeS is a programming language using Typed Feature Structures.
  * [DELPH-IN](http://www.delph-in.net/wiki/index.php/Home) - HPSG, MRS
+ * [CL-Toolbox](https://github.com/SamyaDaleh/CL-Toolbox) - Parsing as Deduction
