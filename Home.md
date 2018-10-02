@@ -6,6 +6,8 @@
 
 ### NLU Group
 
+  *[State of the Art](http://nlpprogress.com/) in NLP
+  *[State of the Art](https://www.eff.org/ai/metrics) in AI
   *[Курсы, конференции, лекции по NLU в Интернете](Курсы,%20конференции,%20лекции)*  
   *[Синтактико-семантический интерфейс](SynSemInterface)*  
   *[Старые материалы (2013-2016)](materials)*   
